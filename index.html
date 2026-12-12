@@ -13,6 +13,30 @@
     background: #fafafa;
     color: #222;
   }
+  .ribbon-wrap {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .ribbon {
+    position: absolute;
+    top: 48px;
+    right: -56px;
+    width: 240px;
+    padding: 8px 0;
+    transform: rotate(45deg);
+    background: linear-gradient(to bottom, #312e81, #818cf8);
+    color: #fff;
+    font: bold 13px system-ui, sans-serif;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    pointer-events: auto;
+  }
   #wheels, #triad-wheels {
     display: flex;
     flex-wrap: wrap;
@@ -106,6 +130,7 @@
 </style>
 </head>
 <body>
+  <div class="ribbon-wrap"><a class="ribbon" href="https://github.com/briandfoy/color-slider">Contribute on GitHub</a></div>
   <div id="wheels">
     <div id="wheel">
       <div class="marker"></div>
