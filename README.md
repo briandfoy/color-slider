@@ -4,7 +4,7 @@ A single-page color tool. Pick a base color with hue, saturation, and
 lightness sliders, or type a hex code, and see its four-color (square)
 and three-color (triad) schemes on color wheels.
 
-Try it at <https://briandfoy.github.io/color-slider/>.
+Try it at <https://colors.theperlreview.com/>.
 
 ## Features
 
